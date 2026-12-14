@@ -34,6 +34,6 @@ group :development, :test do
 end
 
 gem "bcrypt", "~> 3.1"
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.4"
 gem "pagy", "~> 43.8"
 gem "rack-cors", "~> 3.0"
